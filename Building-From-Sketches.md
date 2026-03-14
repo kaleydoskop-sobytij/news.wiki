@@ -4,7 +4,7 @@ Most projects die right here. Not because the idea was bad. Because turning "wha
 
 That is exactly why tools like [pencil dev](https://pencildev.io/) exist. Not to replace you. To catch that spark before it fizzles out.
 
-![Building From Sketches](https://kwork.ru/files/uploaded/3a/b1/52/1a94e419d2/pencil.jpg)
+![Building From Sketches](https://marfushka.my1.ru/img/pencil.jpg)
 
 ## Planning Sucks. Let's Fix That
 
@@ -79,5 +79,5 @@ Imagine this evolving: plans that adapt as requirements shift. Integration with 
 We are not there yet. But the direction is clear. Tools that amplify human creativity, not replace it.
 
 The path from idea to product has always been messy. Tools like pencil dev won is not erase that mess. But they give you a better map. A faster start. One less reason to procrastinate.
-[text](url)
+
 Your next big thing is sitting in your notes app right now. Maybe it is time to stop planning it. And start building it.
